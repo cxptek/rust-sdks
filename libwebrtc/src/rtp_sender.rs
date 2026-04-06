@@ -25,6 +25,11 @@ pub struct RtpSender {
 }
 
 impl RtpSender {
+    #[cfg(not(target_arch = "wasm32"))]
+    pub fn sys_handle(&self) -> cxx::SharedPtr<webrtc_sys::rtp_sender::ffi::RtpSender> {
+        self.handle.sys_handle()
+    }
+
     pub fn track(&self) -> Option<MediaStreamTrack> {
         self.handle.track()
     }

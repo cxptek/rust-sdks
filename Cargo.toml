@@ -16,6 +16,8 @@ members = [
     "imgproc",
     "webrtc-sys",
     "webrtc-sys/build",
+    "lk-frame-transformer",
+    "lk-frame-transformer-uniffi",
 
     "examples/agent_dispatch",
     "examples/api",
@@ -32,7 +34,9 @@ members = [
     "examples/screensharing",
     "examples/send_bytes",
     "examples/webhooks",
-    "examples/wgpu_room"
+    "examples/wgpu_room",
+    "examples/noop_transform",
+    "examples/chacha20_transform"
 ]
 
 [workspace.package]

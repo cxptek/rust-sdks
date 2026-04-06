@@ -1,0 +1,24 @@
+[package]
+name = "lk-frame-transformer"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Custom FrameTransformer (Insertable Streams) for LiveKit Rust SDK"
+repository = "https://github.com/livekit/rust-sdks"
+
+[dependencies]
+webrtc-sys = { path = "../webrtc-sys" }
+libwebrtc = { path = "../libwebrtc" }
+cxx = "1.0"
+thiserror = "2"
+tokio = { workspace = true, features = ["rt"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full"] }
+log = { workspace = true }
+env_logger = { workspace = true }
+
+[build-dependencies]
+webrtc-sys-build = { path = "../webrtc-sys/build" }
+cxx-build = "1.0"
+

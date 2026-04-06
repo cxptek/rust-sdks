@@ -28,6 +28,10 @@ pub struct RtpSender {
 }
 
 impl RtpSender {
+    pub fn sys_handle(&self) -> SharedPtr<sys_rs::ffi::RtpSender> {
+        self.sys_handle.clone()
+    }
+
     pub fn track(&self) -> Option<MediaStreamTrack> {
         let track_handle = self.sys_handle.track();
         if track_handle.is_null() {
